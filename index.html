@@ -54,13 +54,6 @@ h1{font-size:var(--t1)}
 .selo-dz{display:inline-block;margin-bottom:var(--e3);padding:6px 16px;border-radius:99px;background:var(--acao);color:var(--mata);font-weight:700;font-size:var(--t5);letter-spacing:.02em}.cap p.selo-dz{margin-top:0;font-size:var(--t5)}
 .oferta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:var(--e3);padding:18px 24px;border-radius:18px;background:color-mix(in srgb,var(--mata) 55%,transparent);border:1.5px solid var(--acao);color:inherit;text-decoration:none;backdrop-filter:blur(8px);max-width:560px;transition:border-color .2s,background .2s}.oferta:hover{background:color-mix(in srgb,var(--mata) 75%,transparent)}
 .oferta span{display:grid}.oferta small{font-size:var(--t5);color:color-mix(in srgb,var(--branco) 80%,transparent)}.oferta b{font-size:clamp(2.25rem,4vw,3rem);line-height:1;font-weight:750;letter-spacing:-.04em;color:var(--acao)}.oferta i{font-style:normal;font-size:2rem;color:var(--acao);align-self:flex-end;line-height:1.1}.oferta em{flex-basis:100%;font-style:normal;font-size:var(--t5)}.oferta strong{color:var(--acao)}
-#dezembro{background:radial-gradient(circle at 15% 20%,var(--dir2),var(--dir) 55%,#4a0b1a);color:var(--branco);padding:clamp(72px,9vw,128px) var(--lado);overflow:hidden}
-.dz{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--e5) clamp(32px,5vw,80px);align-items:center}
-.dz-n{font-weight:800;font-size:clamp(9rem,22vw,20rem);line-height:.8;letter-spacing:-.07em;color:var(--acao);display:flex;align-items:flex-start;text-shadow:0 18px 60px rgb(0 0 0/.25)}.dz-n small{font-size:.24em;letter-spacing:0;margin:.18em .08em 0 0}
-.sobre{font-weight:700;color:var(--acao);text-transform:uppercase;letter-spacing:.08em;font-size:var(--t5)}#dezembro h2{color:var(--branco);font-size:var(--t2);margin-top:var(--e2)}
-.trilha{margin-top:var(--e4);display:grid;gap:0;counter-reset:t}.trilha li{position:relative;padding:0 0 22px 44px}.trilha li::before{content:"";position:absolute;left:8px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--acao)}.trilha li:not(:last-child)::after{content:"";position:absolute;left:15px;top:26px;bottom:2px;width:2px;background:color-mix(in srgb,var(--acao) 55%,transparent)}.trilha li:last-child::before{background:none;border:2px solid var(--acao)}
-.trilha b{display:block;font-weight:650}.trilha span{color:color-mix(in srgb,var(--branco) 82%,transparent)}.trilha strong{color:var(--acao);font-weight:700}
-.conta-dz{font-weight:600}.conta-dz:empty{display:none}#dezembro .obs{margin-top:var(--e3);font-size:.875rem;color:color-mix(in srgb,var(--branco) 70%,transparent);max-width:56ch}
 .sel em{white-space:nowrap;font-style:normal;font-size:.8125rem;font-weight:700;color:var(--dir);background:color-mix(in srgb,var(--acao) 35%,transparent);padding:2px 10px;border-radius:99px;margin-top:6px;transition:color .3s,background .3s}.sel button:hover em,.sel button[aria-pressed=true] em{background:var(--acao);color:var(--mata)}
 .pdz{margin-top:14px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--branco) 14%,transparent);font-size:var(--t5);line-height:1.45}.pdz b{color:var(--acao)}
 .pain figure.semfoto{display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,var(--k2),var(--k))}.semfoto .bra{width:220px;aspect-ratio:1;filter:drop-shadow(0 20px 40px rgb(0 0 0/.35));animation:chega 1.6s var(--curva)}
@@ -226,7 +219,7 @@ footer{background:var(--mata);color:color-mix(in srgb,var(--branco) 72%,transpar
 footer p{max-width:86ch}
 .fixo{display:none}
 
-@media(max-width:900px){.dz{grid-template-columns:minmax(0,1fr)}.dz-n{font-size:clamp(8rem,42vw,13rem)}
+@media(max-width:900px){
 
 nav li:not(:last-child){display:none}
 .vit,.calc,.ano,.como,.duv,#fim{grid-template-columns:minmax(0,1fr);gap:var(--e5)}#fim{gap:0;min-height:0}#fim>img{position:static;width:100%;height:auto;aspect-ratio:1/1.02}#fim>div{grid-column:1}#fim .selo{left:auto;right:20px;margin:0;bottom:auto;top:calc(100vw - 72px);width:128px;height:128px}.loc{position:static}.loc img{aspect-ratio:16/10}.k1,.k2,.k3,.k4,.k5{grid-column:span 12}.cart li{min-height:232px}.k1{min-height:340px!important}.pz{padding-bottom:0}.cel{height:560px}.fone{width:286px;height:500px}.n29{font-size:58vw}.tempo{grid-template-columns:minmax(0,1fr);gap:0}.tempo::before{left:9px;right:auto;top:8px;bottom:40px;width:2px;height:auto;transform-origin:top}.js .tempo.rv:not(.on)::before{transform:scaleY(0)}.tempo li{padding:0 0 30px 44px}.pe{grid-template-columns:minmax(0,1fr)}
@@ -261,17 +254,10 @@ footer{padding-bottom:128px}
 <section id="topo">
 <picture><source media="(max-width:700px),(orientation:portrait) and (max-width:900px)" srcset="assets/abraco-m.webp"><img src="assets/abraco.webp" alt="Formanda de beca abraça a mãe, as duas de olhos fechados e emocionadas" fetchpriority="high"></picture>
 <div class="cap"><p class="selo-dz promo">Matrícula de dezembro</p><h1>Esse abraço começa com uma inscrição.</h1>
-<a class="oferta promo" href="#dezembro"><span><small>Matrícula</small><b>R$ 99</b></span><i>+</i><span><small>1ª mensalidade</small><b>R$ 99</b></span><em>Mensalidade cheia só em fevereiro. <strong data-dias></strong></em></a><p>Graduação presencial em Santana, a partir de R$ 425 por mês. O mesmo valor até o fim do curso.</p>
+<div class="oferta promo"><span><small>Matrícula</small><b>R$ 99</b></span><i>+</i><span><small>1ª mensalidade</small><b>R$ 99</b></span><em>Mensalidade cheia só em fevereiro. <strong data-dias></strong></em></div><p>Graduação presencial em Santana, a partir de R$ 425 por mês. O mesmo valor até o fim do curso.</p>
 <div class="acao"><a class="btn" data-cta="topo" href="https://sim.grupomadretereza.com.br/i/6hS_gbxKzK3c8Eb_ACCwNA" target="_blank" rel="noopener"><span class="promo">Garantir meus R$ 99</span><span class="depois">Quero minha bolsa</span></a><a href="#cursos">Ver cursos e preços</a></div></div>
 </section>
 
-<section class="promo" id="dezembro"><div class="w dz">
-<div class="dz-n rv" aria-hidden="true"><small>R$</small>99</div>
-<div class="rv"><p class="sobre">Só para quem se matricula em dezembro</p><h2>Comece a faculdade pagando R$ 99</h2>
-<ol class="trilha"><li><b>Agora, em dezembro</b><span>Matrícula por <strong>R$ 99</strong></span></li><li><b>Primeira mensalidade</b><span>Também <strong>R$ 99</strong></span></li><li><b>A partir de fevereiro</b><span>Mensalidade normal, de <strong>R$ 425</strong> ou <strong>R$ 525</strong>, fixa até a formatura</span></li></ol>
-<div class="acao"><a class="btn" data-cta="dezembro" href="https://sim.grupomadretereza.com.br/i/6hS_gbxKzK3c8Eb_ACCwNA" target="_blank" rel="noopener">Garantir meus R$ 99</a><span class="conta-dz" data-dias></span></div>
-<p class="obs">Condição informada pela faculdade para matrículas feitas até 31 de dezembro de 2026. Confirme com a equipe na inscrição.</p></div>
-</div></section>
 <section class="band" id="preco"><div class="w">
 <div class="cab"><h2 class="rv">Presencial, perto de casa e cabe no seu bolso</h2><p class="p rv">Compare com as faculdades particulares presenciais da região Norte. A diferença fica com você.</p></div>
 <div class="comp rv">
